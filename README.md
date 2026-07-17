@@ -1,5 +1,3 @@
-![OpenCode SEO cover: an OpenCode command palette with /seo-audit, schema, geo, content, and backlinks commands over a dark CRT panel](assets/cover.svg)
-
 # OpenCode SEO: SEO Tool for OpenCode
 
 **OpenCode SEO is an open-source SEO analysis tool for [OpenCode](https://opencode.ai).** It runs 25 sub-skills and 18 specialist agents in parallel across technical SEO, content quality (E-E-A-T), Schema.org markup, AI search optimization (GEO), local SEO, e-commerce, and international SEO. Every audit produces a prioritized action plan with testable recommendations grounded in primary-source guidance from Google.
@@ -19,27 +17,11 @@
 - **Parallel execution.** Full site audits spawn up to 15 specialist agents simultaneously. Site-level audits complete in minutes rather than hours.
 - **Falsifiable, not promotional.** Every recommendation carries the first-principle observation it rests on, its dependency relationships, an explicit "how would we know this failed?" check, and a leading indicator. See [Methodology](#methodology).
 
-### Real results
-
-![Google Search Console clicks and impressions for a three-month-old site climbing from launch to steady organic growth between 23 March and 12 June 2026](assets/growth-3-months.png)
-
-Google Search Console for a site started 23 March 2026 and run on this workflow: total clicks and impressions across its first three months, through 12 June 2026.
-
-> Using Claude Code instead of OpenCode? The original [Claude SEO](https://github.com/AgriciDaniel/claude-seo) tool is the source project — install it directly for Claude Code support.
-
 ## Who this is for
 
 - **SEO agencies running 5+ client sites.** Replace quarterly deep audits with weekly automated runs. Same team capacity, 4x audit cadence, every recommendation comes with a falsifiability check the client can verify.
 - **In-house SEO leads at SaaS / publisher / e-commerce companies.** Second-pair-of-eyes before executive reviews. Catches what GSC and Lighthouse hide: schema deprecation, AI-citability gaps, expired-domain heritage risk, parasite-SEO exposure, machine-translation drift.
 - **Freelance SEO consultants.** Anchor day-one client scope with a 15-minute audit and a real 0-100 score. Win the engagement with concrete proof of value before you spend an hour writing the proposal.
-
-![OpenCode SEO command demo](screenshots/seo-command-demo.gif)
-
-Run a full audit and watch parallel agents fan out across the site:
-
-![OpenCode SEO audit demo: parallel subagents producing a prioritized action plan](screenshots/seo-audit-demo.gif)
-
-[Watch the full demo on YouTube](https://www.youtube.com/watch?v=COMnNlUakQk)
 
 ## Table of Contents
 
@@ -116,8 +98,6 @@ opencode
 ```
 
 ## Commands
-
-![OpenCode SEO sub-skill ecosystem: 25 modules grouped into categories around the central orchestrator](assets/sub-skills.svg)
 
 25 user-invocable `/seo-` commands across the orchestrator and its sub-skills. Full reference in [docs/COMMANDS.md](docs/COMMANDS.md).
 
@@ -266,13 +246,9 @@ Other audit outputs follow the same shape: `FULL-AUDIT-REPORT.md` (umbrella audi
 
 ## Architecture
 
-![OpenCode SEO audit signal flow: /seo-audit enters the orchestrator, fans out to 25 sub-skills and 6 parallel audit agents, and converges through the scoring engine into a prioritized report](assets/signal-flow.svg)
-
 Commands are loaded from `commands/seo-*.md`, agents from `agents/seo-*.md`, and supporting skill reference material from `skills/seo-*/`. The orchestrator (`commands/seo.md`) handles industry detection (SaaS, local, ecommerce, publisher, agency), parallel sub-agent dispatch up to 15 simultaneously, and synthesis through the [10-principle framework](#methodology) before emitting the action plan. Full architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Methodology
-
-![OpenCode SEO 10-principle methodology: PERCEIVE, ANALYZE, VALIDATE, and ACT phases with 10 principles arranged by quadrant](assets/framework.svg)
 
 Every audit walks 10 principles grouped into four phases. Each emitted recommendation carries four fields: the first-principle observation it rests on, its dependency relationship to other recommendations, a "how would we know this failed?" check, and a leading indicator to monitor.
 

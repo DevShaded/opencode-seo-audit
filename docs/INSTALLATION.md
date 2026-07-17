@@ -17,7 +17,7 @@ The recommended path. Inside OpenCode:
 
 ```bash
 git clone --depth 1 https://github.com/DevShaded/opencode-seo-audit.git
-bash claude-seo/install.sh
+bash opencode-seo-audit/install.sh
 ```
 
 ### Manual Install (Unix, macOS, Linux)
@@ -40,7 +40,7 @@ rm install.sh
 
 ```powershell
 git clone --depth 1 https://github.com/DevShaded/opencode-seo-audit.git
-powershell -ExecutionPolicy Bypass -File claude-seo\install.ps1
+powershell -ExecutionPolicy Bypass -File opencode-seo-audit\install.ps1
 ```
 
 The Windows path uses `git clone` rather than `irm | iex` because OpenCode's own security guardrails flag piped remote-script execution. Inspect `install.ps1` before running.

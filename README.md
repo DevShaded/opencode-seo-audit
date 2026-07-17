@@ -51,7 +51,7 @@
 
 ```bash
 git clone --depth 1 https://github.com/DevShaded/opencode-seo-audit.git
-bash claude-seo/install.sh
+bash opencode-seo-audit/install.sh
 ```
 
 <details>
@@ -70,7 +70,7 @@ rm install.sh
 
 ```powershell
 git clone --depth 1 https://github.com/DevShaded/opencode-seo-audit.git
-powershell -ExecutionPolicy Bypass -File claude-seo\install.ps1
+powershell -ExecutionPolicy Bypass -File opencode-seo-audit\install.ps1
 ```
 
 > **Why `git clone` instead of `irm | iex`?** Downloading and executing remote code without verification is a supply chain risk. The `git clone` approach lets you inspect `install.ps1` before running it.
@@ -280,7 +280,7 @@ Two real boundaries worth being upfront about.
 
 ```bash
 git clone --depth 1 https://github.com/DevShaded/opencode-seo-audit.git
-bash claude-seo/uninstall.sh
+bash opencode-seo-audit/uninstall.sh
 ```
 
 <details>

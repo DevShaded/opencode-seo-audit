@@ -114,7 +114,7 @@ try {
 $SkillDir = "$env:USERPROFILE\.config\opencode\seo-skills"
 $AgentDir = "$env:USERPROFILE\.config\opencode\agents"
 $CommandsDir = "$env:USERPROFILE\.config\opencode\commands"
-$RepoUrl = "https://github.com/DevShaded/claude-seo"
+$RepoUrl = "https://github.com/DevShaded/opencode-seo-audit"
 # Pin to a specific release tag to prevent silent updates from main.
 # This default MUST be bumped on every release. CI guard
 # (tests/test_manifest_consistency.py) enforces this matches plugin.json.

@@ -10,7 +10,7 @@ main() {
     SKILL_DIR="${HOME}/.config/opencode/seo-skills"
     AGENT_DIR="${HOME}/.config/opencode/agents"
     COMMANDS_DIR="${HOME}/.config/opencode/commands"
-    REPO_URL="https://github.com/DevShaded/claude-seo"
+    REPO_URL="https://github.com/DevShaded/opencode-seo-audit"
     # Pin to a specific release tag to prevent silent updates from main.
     # Override: OPENCODE_SEO_TAG=main bash install.sh
     REPO_TAG="${OPENCODE_SEO_TAG:-v2.2.0}"

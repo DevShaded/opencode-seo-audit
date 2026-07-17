@@ -6,10 +6,10 @@
 
 > **This is a port of [Claude SEO](https://github.com/AgriciDaniel/claude-seo) by [Agrici Daniel](https://agricidaniel.com/about).** All credit for the SEO methodology, sub-skills, agents, Python scripts, and analysis framework goes to AgriciDaniel and the [community contributors](CONTRIBUTORS.md). This fork adapts the tool for [OpenCode](https://opencode.ai) while preserving every feature, script, and analysis capability of the original.
 
-[![CI](https://github.com/DevShaded/claude-seo/actions/workflows/ci.yml/badge.svg)](https://github.com/DevShaded/claude-seo/actions/workflows/ci.yml)
+[![CI](https://github.com/DevShaded/opencode-seo-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/DevShaded/opencode-seo-audit/actions/workflows/ci.yml)
 [![OpenCode](https://img.shields.io/badge/OpenCode-Tool-blue)](https://opencode.ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/github/v/release/DevShaded/claude-seo)](https://github.com/DevShaded/claude-seo/releases)
+[![Version](https://img.shields.io/github/v/release/DevShaded/opencode-seo-audit)](https://github.com/DevShaded/opencode-seo-audit/releases)
 [![Tests](https://img.shields.io/badge/tests-290%20passing-brightgreen)](tests/)
 [![Community](https://img.shields.io/badge/AI%20Marketing%20Hub-Pro%20community-purple)](https://www.skool.com/ai-marketing-hub-pro)
 
@@ -68,7 +68,7 @@ Run a full audit and watch parallel agents fan out across the site:
 ## Installation
 
 ```bash
-git clone --depth 1 https://github.com/DevShaded/claude-seo.git
+git clone --depth 1 https://github.com/DevShaded/opencode-seo-audit.git
 bash claude-seo/install.sh
 ```
 
@@ -76,7 +76,7 @@ bash claude-seo/install.sh
 <summary>One-liner (curl, review then run)</summary>
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DevShaded/claude-seo/main/install.sh > install.sh
+curl -fsSL https://raw.githubusercontent.com/DevShaded/opencode-seo-audit/main/install.sh > install.sh
 cat install.sh        # review before running
 bash install.sh
 rm install.sh
@@ -87,7 +87,7 @@ rm install.sh
 ### Windows (PowerShell)
 
 ```powershell
-git clone --depth 1 https://github.com/DevShaded/claude-seo.git
+git clone --depth 1 https://github.com/DevShaded/opencode-seo-audit.git
 powershell -ExecutionPolicy Bypass -File claude-seo\install.ps1
 ```
 
@@ -303,7 +303,7 @@ Two real boundaries worth being upfront about.
 ## Uninstall
 
 ```bash
-git clone --depth 1 https://github.com/DevShaded/claude-seo.git
+git clone --depth 1 https://github.com/DevShaded/opencode-seo-audit.git
 bash claude-seo/uninstall.sh
 ```
 
@@ -311,7 +311,7 @@ bash claude-seo/uninstall.sh
 <summary>One-liner (curl)</summary>
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DevShaded/claude-seo/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/DevShaded/opencode-seo-audit/main/uninstall.sh | bash
 ```
 
 </details>

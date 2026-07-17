@@ -29,7 +29,7 @@ opencode
 Caution: Prefer downloading, inspecting, then running remote scripts; the pipe-to-shell form below is the less-safe convenience option.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DevShaded/opencode-seo/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/DevShaded/opencode-seo-audit/main/install.sh | bash
 ```
 
 ---
@@ -69,7 +69,7 @@ ls ~/.config/opencode/seo-skills/requirements.txt
 
 If missing, download it directly:
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DevShaded/opencode-seo/main/requirements.txt \
+curl -fsSL https://raw.githubusercontent.com/DevShaded/opencode-seo-audit/main/requirements.txt \
   -o ~/.config/opencode/seo-skills/requirements.txt
 ```
 

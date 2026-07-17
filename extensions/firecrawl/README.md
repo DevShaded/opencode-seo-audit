@@ -4,7 +4,7 @@ Full-site crawling, scraping, and site mapping powered by [Firecrawl](https://ww
 
 ## Prerequisites
 
-- [OpenCode SEO](https://github.com/DevShaded/claude-seo) installed
+- [OpenCode SEO](https://github.com/DevShaded/opencode-seo-audit) installed
 - Node.js 20+
 - Firecrawl API key ([sign up](https://www.firecrawl.dev/app/sign-up) -- free tier: 500 credits/month)
 
@@ -79,4 +79,4 @@ When installed, other Claude SEO skills automatically leverage Firecrawl:
 
 - [Firecrawl Documentation](https://docs.firecrawl.dev/)
 - [Firecrawl MCP Server](https://www.npmjs.com/package/firecrawl-mcp)
-- [OpenCode SEO](https://github.com/DevShaded/claude-seo)
+- [OpenCode SEO](https://github.com/DevShaded/opencode-seo-audit)
